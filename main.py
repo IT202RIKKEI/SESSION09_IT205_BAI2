@@ -17,7 +17,7 @@ if "GE103-CANCEL" in express_orders:
     del express_orders[express_orders.index("GE103-CANCEL")]
 
 # Lấy đơn hàng đầu tiên ra để bắt đầu giao
-current_order = express_orders.pop()
+current_order = express_orders.pop(0)
 
 print("Danh sách đơn hàng còn lại:", express_orders)
 print("Đơn hàng đang giao:", current_order)
